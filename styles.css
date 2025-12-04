@@ -1,0 +1,677 @@
+/* =====================================
+   RESET
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ACTUALIZACIÓN DE ESTILO: 
+   - Nueva fuente 'Poppins' 
+   - Colores más vibrantes y oscuros para un mayor contraste.
+*/
+body {
+    font-family: 'Poppins', 'Segoe UI', Tahoma, sans-serif;
+    background: #1e1e2d; /* Fondo oscuro moderno */
+    color: #f0f4f8; /* Texto claro */
+    line-height: 1.6;
+    padding: 2rem 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+h1 {
+    text-align: center;
+    color: #4CAF50; /* Color primario vibrante */
+    margin-bottom: 0.5rem;
+    font-size: 3rem;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(76, 175, 80, 0.5); /* Efecto sutil de glow */
+}
+
+.subtitle {
+    text-align: center;
+    color: #90a4ae;
+    margin-bottom: 3.5rem; /* Más espacio */
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+h2 {
+    color: #03A9F4 !important; /* Azul secundario para secciones */
+    margin-bottom: 1.5rem;
+    font-size: 2rem !important;
+    border-bottom: 2px solid rgba(3, 169, 244, 0.3);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    margin: 1.5rem 0 1rem 0;
+    color: #ff9800; /* Naranja para subtítulos */
+    font-weight: 600;
+}
+
+code {
+    background: #37474f; /* Fondo oscuro para código */
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-family: 'Fira Code', monospace; /* Fuente de código */
+    font-size: 0.9em;
+    color: #ffcc80; /* Color claro para texto de código */
+}
+
+/* =====================================
+   SECCIONES DEMO - Interfaz Más Llamativa
+   ===================================== */
+
+.demo-section {
+    background: #2a2a3a; /* Fondo oscuro para las secciones */
+    padding: 2.5rem;
+    margin-bottom: 3rem;
+    border-radius: 16px; /* Esquinas más redondeadas */
+    /* Box Shadow más profundo para efecto "elevado" */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 0 5px rgba(76, 175, 80, 0.1);
+    border: 1px solid #3c3c54; /* Borde sutil */
+}
+
+/* =====================================
+   SECCIÓN 1: ESTILOS DE BORDER (+2 Nuevos)
+   ===================================== */
+
+.border-styles-grid {
+    /* Ajustado para acomodar 10 elementos */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+}
+
+.border-box {
+    padding: 1.5rem;
+    background: #37474f; /* Fondo más oscuro para las cajas */
+    border-radius: 8px; 
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid transparent; 
+}
+
+.border-box:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+}
+
+.border-box strong {
+    display: block;
+    margin-bottom: 0.75rem;
+    color: #03A9F4;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.border-box p {
+    font-size: 0.9rem;
+    color: #90a4ae;
+    margin: 0.25rem 0;
+}
+
+/* ⭐ ESTILOS DE BORDER */
+.border-solid { border: 3px solid #4CAF50; }
+.border-dashed { border: 3px dashed #FFEB3B; }
+.border-dotted { border: 3px dotted #FF5722; }
+.border-double { border: 5px double #9C27B0; }
+.border-groove { border: 5px groove #E91E63; }
+.border-ridge { border: 5px ridge #00BCD4; }
+.border-inset { border: 5px inset #FF9800; }
+.border-outset { border: 5px outset #795548; }
+
+/* NUEVOS EJEMPLOS 1 y 2 */
+.border-thick {
+    border-width: 8px; /* Solo especificando el ancho */
+    border-style: solid;
+    border-color: #1de9b6;
+}
+.border-style-mix {
+    /* Muestra la diferencia entre los cuatro estilos con un color */
+    border-top: 5px solid #E91E63;
+    border-right: 5px dashed #FFEB3B;
+    border-bottom: 5px dotted #03A9F4;
+    border-left: 5px double #4CAF50;
+}
+
+/* =====================================
+   SECCIÓN 2: BORDES INDIVIDUALES (+2 Nuevos)
+   ===================================== */
+
+.individual-borders-grid {
+    /* Ajustado para acomodar 6 elementos */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+}
+
+/* Ajuste de colores originales */
+.border-top-only { border-top: 5px solid #4CAF50; }
+.border-bottom-only { border-bottom: 5px solid #FFEB3B; }
+.border-left-only { border-left: 5px solid #FF5722; }
+.border-mixed {
+    border-top: 4px dashed #03A9F4;
+    border-bottom: 4px dotted #4CAF50;
+}
+
+/* NUEVOS EJEMPLOS 3 y 4 */
+.border-right-only {
+    border-right: 5px solid #9C27B0;
+}
+
+.border-width-style-mix {
+    /* Diferentes anchos y estilos */
+    border-top: 10px ridge #FFEB3B;
+    border-bottom: 2px solid #E91E63;
+    border-left: 5px dashed #00BCD4;
+    border-right: 1px dotted #FF9800;
+}
+
+/* =====================================
+   SECCIÓN 3: BORDER-RADIUS (+1 Nuevo)
+   ===================================== */
+
+.radius-grid {
+    /* Ajustado para acomodar 6 elementos */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+}
+
+.radius-box {
+    padding: 2rem;
+    background: linear-gradient(135deg, #FF6F00 0%, #FFCA28 100%); 
+    color: #212121; 
+    text-align: center;
+    border: 4px solid #f0f4f8; 
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(255, 111, 0, 0.4);
+}
+
+/* ⭐ BORDER-RADIUS */
+.radius-small { border-radius: 8px; }
+.radius-medium { border-radius: 20px; }
+.radius-large { border-radius: 40px; }
+.radius-pill { border-radius: 999px; }
+.radius-asymmetric {
+    border-radius: 5px 40px 10px 0; 
+    background: linear-gradient(135deg, #9C27B0 0%, #E91E63 100%);
+}
+
+/* NUEVO EJEMPLO 5 */
+.radius-two-value {
+    /* TL/BR = 10% | TR/BL = 40% */
+    border-radius: 10% 40%;
+    background: linear-gradient(135deg, #4CAF50 0%, #1de9b6 100%);
+}
+
+/* =====================================
+   SECCIÓN 4: FORMAS (+1 Nuevo)
+   ===================================== */
+
+.shapes-grid {
+    /* Ajustado para acomodar 6 elementos */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 2rem;
+    margin-top: 1rem;
+}
+
+.shape-container { text-align: center; }
+
+.shape-container p {
+    margin: 1rem 0 0.5rem 0;
+    font-weight: 600;
+    color: #f0f4f8;
+}
+
+.shape {
+    width: 120px; 
+    height: 120px;
+    margin: 0 auto;
+    background: linear-gradient(45deg, #1de9b6 0%, #00bcd4 100%);
+    border: 4px solid #f0f4f8;
+    box-shadow: 0 5px 15px rgba(0, 188, 212, 0.3);
+}
+
+/* ⭐ FORMAS CON BORDER-RADIUS */
+.circle { border-radius: 50%; }
+.rounded-square { border-radius: 25px; }
+.top-rounded { border-radius: 50% 50% 0 0; }
+.leaf { border-radius: 0 70% 30% 100%; }
+.teardrop {
+    width: 100px; 
+    height: 120px;
+    border-radius: 50% 50% 50% 0; 
+    transform: rotate(-45deg); 
+    margin-top: 20px; 
+    background: linear-gradient(45deg, #FF5722 0%, #FF9800 100%);
+    border: 4px solid #f0f4f8;
+}
+
+/* NUEVO EJEMPLO 6 */
+.banner {
+    width: 150px;
+    height: 80px;
+    /* Redondeado en la parte superior izquierda y en la inferior derecha */
+    border-radius: 100px 0 100px 0; 
+    background: linear-gradient(90deg, #9C27B0 0%, #E91E63 100%);
+    border: 4px solid #f0f4f8;
+}
+
+/* =====================================
+   SECCIÓN 5: BOTONES (+2 Nuevos)
+   ===================================== */
+
+.buttons-demo {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin: 1rem 0 2rem 0;
+}
+
+.btn {
+    padding: 14px 28px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    text-transform: uppercase;
+    position: relative; /* Necesario para 3D Press */
+}
+
+/* Botones sólidos */
+.btn-filled {
+    background: #4CAF50;
+    color: white;
+    border: 2px solid #4CAF50;
+}
+
+.btn-filled:hover {
+    background: #388E3C;
+    border-color: #388E3C;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(76, 175, 80, 0.4);
+}
+
+.btn-outline {
+    background: transparent;
+    color: #03A9F4;
+    border: 2px solid #03A9F4;
+}
+
+.btn-outline:hover {
+    background: #03A9F4;
+    color: white;
+    box-shadow: 0 4px 10px rgba(3, 169, 244, 0.3);
+}
+
+.btn-ghost {
+    background: transparent;
+    color: #FF9800;
+    border: 2px solid transparent;
+}
+
+.btn-ghost:hover {
+    border-color: #FF9800;
+    background: rgba(255, 152, 0, 0.1);
+}
+
+/* NUEVO EJEMPLO 7 */
+.btn-pill-outline {
+    background: transparent;
+    color: #1de9b6;
+    border: 3px solid #1de9b6;
+    border-radius: 999px; /* Borde de pastilla */
+}
+.btn-pill-outline:hover {
+    background: rgba(29, 233, 182, 0.2);
+    transform: scale(1.05);
+}
+
+/* Botones con efectos */
+.btn-border-grow {
+    background: #37474f; 
+    color: #FFEB3B;
+    border: 2px solid #FFEB3B;
+}
+
+.btn-border-grow:hover {
+    border-width: 5px; 
+    color: #fff;
+    background: #FFEB3B;
+}
+
+.btn-border-spin {
+    background: #37474f;
+    color: #E91E63;
+    border: 3px dashed #E91E63;
+    border-radius: 50px;
+}
+
+.btn-border-spin:hover {
+    border-style: solid;
+    transform: rotate(720deg); 
+    border-color: #00BCD4; 
+}
+
+.btn-slide-border {
+    background: #37474f;
+    color: #00BCD4;
+    border: none;
+    border-bottom: 3px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-slide-border::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: #00BCD4;
+    transition: width 0.3s ease-out;
+}
+
+.btn-slide-border:hover::after {
+    width: 100%;
+}
+
+/* NUEVO EJEMPLO 8 */
+.btn-3d-press {
+    background: #9C27B0;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    /* Sombra para el efecto 3D */
+    box-shadow: 0 6px #7b1fa2; 
+    transform: translateY(0);
+}
+.btn-3d-press:active {
+    /* El botón se 'presiona' */
+    box-shadow: 0 2px #7b1fa2; /* La sombra se reduce */
+    transform: translateY(4px); /* El botón se desplaza 4px hacia abajo */
+}
+
+
+/* =====================================
+   SECCIÓN 6: CARDS (+2 Nuevos)
+   ===================================== */
+
+.cards-grid {
+    display: grid;
+    /* Ajustado para acomodar 6 elementos */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    padding: 2rem;
+    background: #37474f; 
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    color: #f0f4f8;
+}
+
+.card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.card h3 {
+    color: #FFEB3B;
+    margin: 0 0 1rem 0;
+    font-size: 1.2rem;
+    border-bottom: 1px dashed rgba(255, 235, 59, 0.3);
+    padding-bottom: 0.5rem;
+}
+
+.card p {
+    color: #b0bec5;
+    font-size: 0.95rem;
+    margin: 0.5rem 0;
+}
+
+/* Estilos de cards originales */
+.card-simple { border: 1px solid #4CAF50; border-radius: 10px; }
+.card-thick { border: 4px solid #03A9F4; border-radius: 16px; }
+.card-accent { border: 1px solid #3c3c54; border-left: 6px solid #FF9800; border-radius: 6px; }
+.card-dashed { border: 3px dashed #E91E63; border-radius: 12px; }
+
+/* NUEVOS EJEMPLOS 9 y 10 */
+.card-double-border {
+    border: 6px double #1de9b6; /* Borde doble */
+    border-radius: 8px;
+}
+
+.card-soft-shadow {
+    border: none; /* Sin borde explícito */
+    border-radius: 12px;
+    /* Sombra suave y grande, sin elevación */
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2), 0 10px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* =====================================
+   SECCIÓN 7: AVATARES (+1 Nuevo)
+   ===================================== */
+
+.avatars-demo {
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.avatar-container { text-align: center; }
+
+.avatar-container p {
+    margin-top: 0.75rem;
+    font-weight: 600;
+    color: #f0f4f8;
+}
+
+.avatar {
+    width: 120px; 
+    height: 120px;
+    overflow: hidden;
+    border: 4px solid #4CAF50;
+    box-shadow: 0 0 15px rgba(76, 175, 80, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+    transform: scale(1.05);
+    border-color: #03A9F4;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-circle { border-radius: 50%; }
+.avatar-rounded { border-radius: 30px; }
+.avatar-square { border-radius: 4px; }
+
+/* NUEVO EJEMPLO 11 */
+.avatar-badge {
+    border-radius: 50%;
+    border: 8px solid transparent; /* Ancho del anillo */
+    /* Usando background clip para crear el anillo */
+    background: 
+        linear-gradient(#37474f, #37474f) padding-box,
+        linear-gradient(45deg, #FFEB3B, #FF5722) border-box; /* Gradiente como borde */
+    /* Eliminamos el box-shadow por defecto para evitar conflicto con el gradiente */
+    box-shadow: none; 
+}
+
+
+/* =====================================
+   SECCIÓN 8: EFECTOS AVANZADOS (+1 Nuevo)
+   ===================================== */
+
+.advanced-grid {
+    display: grid;
+    /* Ajustado para acomodar 4 elementos */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.advanced-box {
+    padding: 2.5rem;
+    text-align: center;
+    border-radius: 16px;
+    transition: all 0.4s ease;
+    background: #37474f;
+    color: #f0f4f8;
+}
+
+.advanced-box p { margin: 0.75rem 0; }
+
+/* Border con gradiente (truco) */
+.gradient-border {
+    background: 
+        linear-gradient(#2a2a3a, #2a2a3a) padding-box,
+        linear-gradient(45deg, #FF5722, #FFEB3B, #4CAF50) border-box;
+    border: 5px solid transparent; 
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.gradient-border:hover {
+    box-shadow: 0 0 30px rgba(255, 152, 0, 0.5);
+}
+
+/* Border con glow */
+.glow-border {
+    border: 3px solid #03A9F4;
+    box-shadow: 0 0 15px rgba(3, 169, 244, 0.6);
+}
+
+.glow-border:hover {
+    box-shadow: 0 0 40px rgba(3, 169, 244, 0.9), inset 0 0 10px rgba(3, 169, 244, 0.5);
+    transform: scale(1.02);
+}
+
+/* Border animado */
+.animated-border {
+    border: 3px solid #E91E63;
+    position: relative;
+    overflow: hidden;
+}
+
+.animated-border::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 3px solid transparent;
+    border-radius: inherit;
+    transition: border-color 0.5s ease-in-out;
+}
+
+.animated-border:hover::before {
+    border-top-color: #4CAF50;
+    border-right-color: #FFEB3B;
+    border-bottom-color: #03A9F4;
+    border-left-color: #FF5722;
+}
+
+/* NUEVO EJEMPLO 12: Pulsing Glow */
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 5px #1de9b6, inset 0 0 5px #1de9b6;
+    }
+    50% {
+        box-shadow: 0 0 20px #1de9b6, inset 0 0 10px #1de9b6;
+    }
+    100% {
+        box-shadow: 0 0 5px #1de9b6, inset 0 0 5px #1de9b6;
+    }
+}
+
+.pulsing-glow {
+    border: 3px solid #1de9b6;
+    animation: pulse-glow 2s infinite alternate; /* Aplicar animación */
+}
+
+
+/* =====================================
+   CÓDIGO DE REFERENCIA
+   ===================================== */
+
+.code-section {
+    background: #151520; 
+    color: #ecf0f1;
+}
+
+.code-section h2 {
+    color: #FFEB3B !important;
+}
+
+pre {
+    background: #1e1e2d; 
+    padding: 2rem;
+    border-radius: 12px;
+    overflow-x: auto;
+    font-family: 'Fira Code', monospace;
+    line-height: 1.8;
+    margin-top: 1.5rem;
+    border: 1px solid #3c3c54;
+}
+
+pre code {
+    color: #1de9b6; 
+    font-size: 0.95rem;
+    background: none;
+}
+
+/* =====================================
+   RESPONSIVE
+   ===================================== */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    h1 {
+        font-size: 2.5rem;
+    }
+    
+    .demo-section {
+        padding: 1.5rem 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .border-styles-grid,
+    .individual-borders-grid,
+    .radius-grid,
+    .cards-grid,
+    .shapes-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .buttons-demo {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .btn {
+        width: 100%;
+    }
+}

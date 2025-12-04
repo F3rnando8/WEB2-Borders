@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bordes y Border-Radius | Box Model</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bordes y Border-Radius</h1>
+        <p class="subtitle">Dominando las propiedades de border en CSS</p>
+
+        <section class="demo-section">
+            <h2>1. Estilos de Border</h2>
+            <div class="border-styles-grid">
+                <div class="border-box border-solid">
+                    <strong>solid</strong>
+                    <p>border: 3px solid #4CAF50;</p>
+                </div>
+                
+                <div class="border-box border-dashed">
+                    <strong>dashed</strong>
+                    <p>border: 3px dashed #FFEB3B;</p>
+                </div>
+                
+                <div class="border-box border-dotted">
+                    <strong>dotted</strong>
+                    <p>border: 3px dotted #FF5722;</p>
+                </div>
+                
+                <div class="border-box border-double">
+                    <strong>double</strong>
+                    <p>border: 5px double #9C27B0;</p>
+                </div>
+                
+                <div class="border-box border-groove">
+                    <strong>groove</strong>
+                    <p>border: 5px groove #E91E63;</p>
+                </div>
+                
+                <div class="border-box border-ridge">
+                    <strong>ridge</strong>
+                    <p>border: 5px ridge #00BCD4;</p>
+                </div>
+                
+                <div class="border-box border-inset">
+                    <strong>inset</strong>
+                    <p>border: 5px inset #FF9800;</p>
+                </div>
+                
+                <div class="border-box border-outset">
+                    <strong>outset</strong>
+                    <p>border: 5px outset #795548;</p>
+                </div>
+
+                <div class="border-box border-thick">
+                    <strong>Grueso (8px)</strong>
+                    <p>border-width: 8px;</p>
+                </div>
+                
+                <div class="border-box border-style-mix">
+                    <strong>Estilo Mixto</strong>
+                    <p>border: 2px solid / 5px dotted;</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>2. Bordes Individuales por Lado</h2>
+            <div class="individual-borders-grid">
+                <div class="border-box border-top-only">
+                    <strong>Solo arriba</strong>
+                    <p>border-top: 5px solid #4CAF50;</p>
+                </div>
+                
+                <div class="border-box border-bottom-only">
+                    <strong>Solo abajo</strong>
+                    <p>border-bottom: 5px solid #FFEB3B;</p>
+                </div>
+                
+                <div class="border-box border-left-only">
+                    <strong>Solo izquierda</strong>
+                    <p>border-left: 5px solid #FF5722;</p>
+                </div>
+                
+                <div class="border-box border-mixed">
+                    <strong>Colores Múltiples</strong>
+                    <p>top: dash/blue; bottom: solid/green;</p>
+                </div>
+                
+                <div class="border-box border-right-only">
+                    <strong>Solo derecha</strong>
+                    <p>border-right: 5px solid #9C27B0;</p>
+                </div>
+
+                <div class="border-box border-width-style-mix">
+                    <strong>Width/Style Mix</strong>
+                    <p>top: 10px; bottom: 2px;</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>3. Border-Radius (Esquinas Redondeadas)</h2>
+            <div class="radius-grid">
+                <div class="radius-box radius-small">
+                    <strong>Pequeño</strong>
+                    <p>border-radius: 8px;</p>
+                </div>
+                
+                <div class="radius-box radius-medium">
+                    <strong>Mediano</strong>
+                    <p>border-radius: 20px;</p>
+                </div>
+                
+                <div class="radius-box radius-large">
+                    <strong>Grande</strong>
+                    <p>border-radius: 40px;</p>
+                </div>
+                
+                <div class="radius-box radius-pill">
+                    <strong>Pill (Pastilla)</strong>
+                    <p>border-radius: 999px;</p>
+                </div>
+
+                <div class="radius-box radius-asymmetric">
+                    <strong>Asimétrico (4 valores)</strong>
+                    <p>border-radius: 5px 40px 10px 0;</p>
+                </div>
+
+                 <div class="radius-box radius-two-value">
+                    <strong>Dos Valores (X Y)</strong>
+                    <p>border-radius: 10% 40%;</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>4. Creando Formas</h2>
+            <div class="shapes-grid">
+                <div class="shape-container">
+                    <div class="shape circle"></div>
+                    <p><strong>Círculo</strong></p>
+                    <code>border-radius: 50%;</code>
+                </div>
+                
+                <div class="shape-container">
+                    <div class="shape rounded-square"></div>
+                    <p><strong>Cuadrado Redondeado</strong></p>
+                    <code>border-radius: 25px;</code>
+                </div>
+                
+                <div class="shape-container">
+                    <div class="shape top-rounded"></div>
+                    <p><strong>Top Redondeado</strong></p>
+                    <code>border-radius: 50% 50% 0 0;</code>
+                </div>
+                
+                <div class="shape-container">
+                    <div class="shape leaf"></div>
+                    <p><strong>Hoja</strong></p>
+                    <code>border-radius: 0 70% 30% 100%;</code>
+                </div>
+                
+                <div class="shape-container">
+                    <div class="shape teardrop"></div>
+                    <p><strong>Gota (Teardrop)</strong></p>
+                    <code>border-radius: 50% 50% 50% 0;</code>
+                </div>
+                
+                <div class="shape-container">
+                    <div class="shape banner"></div>
+                    <p><strong>Bandera (Banner)</strong></p>
+                    <code>border-radius: 100px 0;</code>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>5. Botones con Diferentes Estilos de Borde</h2>
+            
+            <h3>Botones Sólidos y Outline</h3>
+            <div class="buttons-demo">
+                <button class="btn btn-filled">Filled</button>
+                <button class="btn btn-outline">Outline</button>
+                <button class="btn btn-ghost">Ghost</button>
+                
+                <button class="btn btn-pill-outline">Pill Outline</button>
+            </div>
+
+            <h3>Botones con Efectos</h3>
+            <div class="buttons-demo">
+                <button class="btn btn-border-grow">Border Grow</button>
+                <button class="btn btn-border-spin">Border Spin</button>
+                <button class="btn btn-slide-border">Slide Border</button>
+                
+                <button class="btn btn-3d-press">3D Press</button>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>6. Cards con Estilos de Borde</h2>
+            <div class="cards-grid">
+                <div class="card card-simple">
+                    <h3>Card Simple</h3>
+                    <p>border: 1px solid #4CAF50;</p>
+                    <p>border-radius: 10px;</p>
+                </div>
+                
+                <div class="card card-thick">
+                    <h3>Card con Borde Grueso</h3>
+                    <p>border: 4px solid #03A9F4;</p>
+                    <p>border-radius: 16px;</p>
+                </div>
+                
+                <div class="card card-accent">
+                    <h3>Card con Acento</h3>
+                    <p>border-left: 6px solid #FF9800;</p>
+                    <p>border-radius: 6px;</p>
+                </div>
+                
+                <div class="card card-dashed">
+                    <h3>Card con Borde Punteado</h3>
+                    <p>border: 3px dashed #E91E63;</p>
+                    <p>border-radius: 12px;</p>
+                </div>
+                
+                <div class="card card-double-border">
+                    <h3>Card Doble Borde</h3>
+                    <p>border: 6px double #1de9b6;</p>
+                    <p>border-radius: 8px;</p>
+                </div>
+                
+                <div class="card card-soft-shadow">
+                    <h3>Card Sombra Suave</h3>
+                    <p>Sin borde, solo sombra</p>
+                    <p>border-radius: 12px;</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>7. Avatares y Badges</h2>
+            <div class="avatars-demo">
+                <div class="avatar-container">
+                    <div class="avatar avatar-circle">
+                        <img src="FT-Perfil.jpg" alt="Avatar">
+                    </div>
+                    <p>Circular</p>
+                </div>
+                
+                <div class="avatar-container">
+                    <div class="avatar avatar-rounded">
+                        <img src="Sistemas.jpeg" alt="Avatar">
+                    </div>
+                    <p>Redondeado</p>
+                </div>
+                
+                <div class="avatar-container">
+                    <div class="avatar avatar-square">
+                        <img src="SC.jpeg" alt="Avatar">
+                    </div>
+                    <p>Cuadrado</p>
+                </div>
+
+                <div class="avatar-container">
+                    <div class="avatar avatar-badge">
+                        <img src="UPDS.jpeg" alt="Avatar">
+                    </div>
+                    <p>Anillo (Badge)</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section">
+            <h2>8. Efectos Avanzados con Bordes</h2>
+            <div class="advanced-grid">
+                <div class="advanced-box gradient-border">
+                    <p><strong>Border con Gradiente</strong></p>
+                    <p>Usando background y padding</p>
+                </div>
+                
+                <div class="advanced-box glow-border">
+                    <p><strong>Border con Glow</strong></p>
+                    <p>Usando box-shadow</p>
+                </div>
+                
+                <div class="advanced-box animated-border">
+                    <p><strong>Border Animado</strong></p>
+                    <p>Transición en hover</p>
+                </div>
+                
+                <div class="advanced-box pulsing-glow">
+                    <p><strong>Glow Pulsante</strong></p>
+                    <p>Efecto con animación</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="demo-section code-section">
+            <h2>📝 Referencia Rápida de Borders</h2>
+            <pre><code>/* Border completo (width style color) */
+border: 5px solid #4CAF50;
+
+/* Bordes individuales */
+border-top: 5px solid #03A9F4;
+border-right: 5px dashed #FFEB3B;
+border-bottom: 5px dotted #FF5722;
+border-left: 5px double #E91E63;
+
+/* Border-radius */
+border-radius: 15px; /* Todos los lados */
+border-radius: 10px 40px 5px 0; /* TL TR BR BL (Asimétrico) */
+border-radius: 10% 40%; /* TL/BR y TR/BL (Dos valores) */
+border-radius: 50%; /* Círculo */
+
+/* Estilos: solid | dashed | dotted | double | groove | ridge | inset | outset | none */</code></pre>
+        </section>
+    </div>
+</body>
+</html>
